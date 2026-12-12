@@ -1,0 +1,6 @@
+target/
+.agentic/
+.idea/
+.vscode/settings.json
+*.log
+__pycache__/

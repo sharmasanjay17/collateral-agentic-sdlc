@@ -1,0 +1,1 @@
+Use the `qa-testing-agent`. Validate implementation against approved acceptance criteria. Add missing JUnit tests, run `mvn test`, and write `artifacts/test-report.md` with actual results, coverage gaps, defects, and evidence. Do not silently change business behavior.

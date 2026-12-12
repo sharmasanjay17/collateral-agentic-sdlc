@@ -1,0 +1,1 @@
+Use the `java-coding-agent`. Implement the approved LOAN-201 scope using the existing Java/Spring Boot project. Read approved requirements and architecture first. Use BigDecimal, validate inputs, add unit/API tests, run `mvn test`, and write `artifacts/implementation-notes.md`. Do not commit or push. Summarize the diff for developer review.

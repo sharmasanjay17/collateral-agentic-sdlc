@@ -1,0 +1,1 @@
+Use the `architecture-agent`. Read the human-approved `artifacts/requirements.md` and existing source. Produce `artifacts/architecture.md` with API contract, domain model, sequence, data ownership, controls, observability, trade-offs, and open decisions. Do not implement code. Identify architecture approval items for the Solution Architect and Security partner.

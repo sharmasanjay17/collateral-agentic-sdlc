@@ -1,0 +1,1 @@
+Use the `release-readiness-agent` to consolidate all artifacts into `artifacts/release-checklist.md`. Missing evidence must be BLOCKED. End with a Go/No-Go recommendation for a human Release Manager. Do not deploy.

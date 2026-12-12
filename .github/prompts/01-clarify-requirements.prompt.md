@@ -1,0 +1,1 @@
+Use the `requirements-agent` on `examples/LOAN-201.md`. Inspect the repository and draft `artifacts/requirements.md`. Separate confirmed rules, assumptions, and open questions. Do not invent business policy. Make acceptance criteria testable and identify which questions require Product Owner approval. Stop and summarize the human decisions needed.
